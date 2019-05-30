@@ -20,14 +20,14 @@ MasonPy的DSL指令格式是由List表達，一個功能塊的List格式為[功�
 
 以此種設置方式若對List中的個功能塊List之間任意調換順序仍可正確，只要連結線無誤，程式會依據起使功能塊Start開始索引，依照連結線名稱索引跳至下一指定功能塊執行動作，直至到功能塊End結束流程程式。
 
-list =[
-[Block_A],
-[Block_B],
-[Block_C],
-.
-.
-.
-]
+>list =[
+>[Block_A],
+>[Block_B],
+>[Block_C],
+>.
+>.
+>.
+>]
 
 ***
 ## example
