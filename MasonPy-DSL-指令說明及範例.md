@@ -42,7 +42,9 @@ list =[
 list=[
 
 [ 'Start0', 'ExtremePointMode', [ ], [ 'line_0' ] ],
+
 [ 'Mode0', 'testMode_A', [ 'line_0' ], [ 'line_1' ] ],
+
 [ 'Decision0', 'Decide', [ 'line_1' ], [ 'line_2', 'line_6'], ,[ 'X', 100, '>' ] ]
 
 [ 'Mode1', 'testMode_B', [ 'line_2', 'line_5' ], [ 'line_3' ] ],
