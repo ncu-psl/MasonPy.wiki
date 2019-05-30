@@ -48,13 +48,14 @@ list=[
 [ 'Decision0', 'Decide', [ 'line_1' ], [ 'line_2', 'line_6'], ,[ 'X', 100, '>' ] ]
 
 [ 'Mode1', 'testMode_B', [ 'line_2', 'line_5' ], [ 'line_3' ] ],
+
 [ 'Loop0', 'Loop', [ 'line_3' ], [ 'line_4', 'line_5' ],[ None, None, None ], 5 ],
 
 [ 'Mode2', 'testMode_C', [ 'line_6', 'line_9' ], [ 'line_7' ] ],
+
 [ 'Loop0', 'Loop', [ 'line_7' ], [ 'line_8', 'line_9' ], [ 'X', 0, '=' ], 5 ],
 
 [ 'End0', 'ExtremePointMode', [ 'line_4', 'line_8' ], [ ] ],
-
 
 ]
 
