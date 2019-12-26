@@ -33,3 +33,42 @@
 | 檢查Loop的Counter  | `Counter 錯誤` |
 | 檢查Loop是否有條件式或 Counter  | `至少須設定 條件式 或 Counter` |
 
+
+
+***
+# Debugger UML Diagram
+![Debugger UML](https://user-images.githubusercontent.com/32979665/58602807-ce6b9700-82c0-11e9-8075-23b2d41b2a06.JPG)
+***
+## Debugger error message
+***
+## Endpoint error message
+
+| Endpoint error message | --- | --- |
+|    :---     |     :---      |     :---      |
+| Error: endpoint error  | insufficient quantity | exceeding quantity |
+| Check the number of endpoints Start  | `missing Start` | `Start can only have one` |
+| Check the number of endpoints End | `missing End` |      ---      |
+***
+## Connection line error message
+
+| Connection line error message | --- | --- | --- | --- |
+|    :---     |     :---      |     :---      |     :---      |     :---      |
+| Error:  connection line error  | insufficient number of input lines | exceeding input lines | insufficient number of output lines | exceeding output lines |
+| Check the number of connection line in Start  | `Start should not have an input line` | `Start should not have an input line` | `Start missing output line` | `Start can only have one output line` |
+| Check the number of connection line in End | `End missing input line` |      ---      |      ---      | `End should not have an output line` |
+| Check the number of connection line in Process | `Process missing input line` |      ---      | `Process missing output line` | `Process can only have one output line` |
+| Check the number of connection line in Decision | `Decision missing input line` |      ---      | `Decision must be two output lines, currently less than ?` | `Decision can only be two output lines, currently exceeding quantity` |
+| Check the number of connection line in Loop | `Loop missing input line` |      ---      | `Loop must be two output lines, currently less than ?` | `Loop can only be two output lines, currently exceeding quantity` |
+***
+## Decision parameter setting error
+| Decision parameter setting error | --- |
+|    :---     |     :---      |
+| Check decision condition  | `condition comparison value error` |
+***
+## Loop parameter setting error
+| Loop parameter setting error | --- |
+|    :---     |     :---      |
+| Check Loop termination condition  | `condition comparison` |
+| Check Loop's counter  | `counter error` |
+| Check if Loop contains condition or Counter  | `must be set condition or counter` |
+
