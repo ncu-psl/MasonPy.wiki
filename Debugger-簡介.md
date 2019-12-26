@@ -57,8 +57,8 @@
 | Check the number of connection line in Start  | `Start should not have an input line` | `Start should not have an input line` | `Start missing output line` | `Start can only have one output line` |
 | Check the number of connection line in End | `End missing input line` |      ---      |      ---      | `End should not have an output line` |
 | Check the number of connection line in Process | `Process missing input line` |      ---      | `Process missing output line` | `Process can only have one output line` |
-| Check the number of connection line in Decision | `Decision missing input line` |      ---      | `Decision must be two output lines, currently less than ?` | `Decision can only be two output lines, currently exceeding quantity` |
-| Check the number of connection line in Loop | `Loop missing input line` |      ---      | `Loop must be two output lines, currently less than ?` | `Loop can only be two output lines, currently exceeding quantity` |
+| Check the number of connection line in Decision | `Decision missing input line` |      ---      | `Decision must be two output lines, currently less than N` | `Decision can only be two output lines, currently exceeding quantity` |
+| Check the number of connection line in Loop | `Loop missing input line` |      ---      | `Loop must be two output lines, currently less than N` | `Loop can only be two output lines, currently exceeding quantity` |
 ***
 ## Decision parameter setting error
 | Decision parameter setting error | --- |
