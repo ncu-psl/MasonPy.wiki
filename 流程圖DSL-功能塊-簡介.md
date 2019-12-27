@@ -13,18 +13,18 @@
 ## Loop功能塊
 >Loop功能塊提供循環的功能，在程式設計中循環式常見的手法，附帶有兩種設定循環的方式，計數器及終止條件方式，可選擇其一方式設定或兩種方式同時使用，條件達到其一則會終止循環。計數器可以直接指定循環次數，終止條件方面同於Decision的方式設定終止條件一旦達到，就結束循環，Loop功能近似於能做到while迴圈設定循環次數，內部並寫有判斷條件，達到就break出迴圈。  
 
-# Basic functional units: Start, End, Process, Decision, Loop
+# Basic functional blocks: Start, End, Process, Decision, Loop
 
 ## Start, End
->ExtremePoint(Start、End) units plays the role as the start/end of the flow diagram.
+>ExtremePoint(Start、End) blocks plays the role as the start/end of the flow diagram.
 ## Process
->Process unit is the predefined method which engineers would probably use in their program. But there is a restricted format, for the program will read the variable names and values as a reference for what should do next while running the Decision and Loop units, this ensures that user's input and modification can be executed correctly after following the format. There are some variable setting areas:
+>Process block is the predefined method which engineers would probably use in their program. But there is a restricted format, for the program will read the variable names and values as a reference for what should do next while running the Decision and Loop, this ensures that user's input and modification can be executed correctly after following the format. There are some variable setting areas:
 >- Formula setting area provides engineers to create variables and formulas. 
 >- Variable modification area allows users to enter or modify parameter. 
 >- Function block description area which enables engineers to add the formula description for the functional unit to the End-User.
 ## Decision
 >Decision can index the variable and provide the options to the End-Users, in order to avoid them using a non-existent variable which may lead to the program fail. 
->Decision allows the user to select the variable, for example, comparison symbols (>, <, =, ≦, ≧), and then enter the parameters. In this way, there's no need for users to understand how to write a program, simply insert the decision block to control the process of the the flow diagram. It allows users to set two possible output, one for conditional true the other for false. According to the conditional expression and the parameters, decision unit will determine which way to go and perform the next execution.
+>Decision allows the user to select the variable, for example, comparison symbols (>, <, =, ≦, ≧), and then enter the parameters. In this way, there's no need for users to understand how to write a program, simply insert the decision block to control the process of the the flow diagram. It allows users to set two possible output, one for conditional true the other for false. According to the conditional expression and the parameters, decision block will determine which way to go and perform the next execution.
 ## Loop
 >The Loop provides the function of looping. In the programming design, loop is a common mechanism. There are two ways to create the loop, 
 >1. the counter 
