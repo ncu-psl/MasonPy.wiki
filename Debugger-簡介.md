@@ -41,13 +41,13 @@
 ***
 ## Debugger error message
 ***
-## Endpoint error message
+## Extreme Point error message
 
-| Endpoint error message | --- | --- |
+| Extreme Point error message | --- | --- |
 |    :---     |     :---      |     :---      |
-| Error: endpoint error  | insufficient quantity | exceeding quantity |
-| Check the number of endpoints Start  | `missing Start` | `Start can only have one` |
-| Check the number of endpoints End | `missing End` |      ---      |
+| Error: extreme point error  | insufficient quantity | exceeding quantity |
+| Check the number of extreme points Start  | `missing Start` | `Start can only have one` |
+| Check the number of extreme points End | `missing End` |      ---      |
 ***
 ## Connection line error message
 
